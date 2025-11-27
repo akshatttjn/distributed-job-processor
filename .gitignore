@@ -1,0 +1,11 @@
+# Node
+node_modules/
+dist/
+.env
+
+# Docker
+pgdata/
+*.pid
+
+# OS
+.DS_Store
